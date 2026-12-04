@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TARUN'S Dental Clinic — Fandichaka, Baleswar</title>
+  <meta name="description" content="TARUN'S Dental Clinic (ତରୁଣଙ୍କ ଦନ୍ତ ଚିକିତ୍ସାଳୟ) in Fandichaka, Baleswar, Odisha. Gentle, modern dental care for the whole family — check-ups, root canals, implants, aligners, whitening and kids' dentistry." />
+  <meta name="theme-color" content="#0D3631" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230D3631'/%3E%3Cpath d='M20 14c6-4 9 0 12 0s6-4 12 0c7 5 6 15 4 21-1 4-3 6-3 10-1 6-2 9-4 9-3 0-3-6-4-10-1-3-3-4-5-4s-4 1-5 4c-1 4-1 10-4 10-2 0-3-3-4-9 0-4-2-6-3-10-2-6-3-16 4-21z' fill='%23F4F0E8'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Oriya:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    /* Language: mix (default: ଓଡ଼ିଆ + English) · or (ଓଡ଼ିଆ) · en (English). ?lang=en|or|mix overrides. */
+    (function () {
+      var d = document.documentElement, m = 'mix', ok = /^(mix|or|en)$/;
+      d.classList.add('js');
+      try {
+        var q = new URLSearchParams(location.search).get('lang'), s = localStorage.getItem('tdc-lang');
+        m = ok.test(q) ? q : ok.test(s) ? s : 'mix';
+      } catch (e) {}
+      d.lang = m === 'en' ? 'en' : 'or';
+      d.setAttribute('data-ui', m);
+      if (m !== 'en') {
+        d.classList.add('i18n-wait'); // hide the English source text until js/main.js swaps it in
+        setTimeout(function () { d.classList.remove('i18n-wait'); }, 2500);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="TARUN'S Dental Clinic — home">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect class="bm-bg" width="64" height="64" rx="18" />
+          <path class="bm-tooth" d="M20 14c6-4 9 0 12 0s6-4 12 0c7 5 6 15 4 21-1 4-3 6-3 10-1 6-2 9-4 9-3 0-3-6-4-10-1-3-3-4-5-4s-4 1-5 4c-1 4-1 10-4 10-2 0-3-3-4-9 0-4-2-6-3-10-2-6-3-16 4-21z" />
+          <path class="bm-spark" d="M52 7l1.3 3.2L56.5 11.5l-3.2 1.3L52 16l-1.3-3.2L47.5 11.5l3.2-1.3z" />
+        </svg>
+        <span class="brand-text"><strong>TARUN'S</strong><small data-i18n="brand.sub">Dental Clinic · Fandichaka</small></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#smile-map" data-i18n="nav.map">Smile Map</a>
+        <a href="#treatments" data-i18n="nav.treat">Treatments</a>
+        <a href="#shade" data-i18n="nav.shade">Shade Studio</a>
+        <a href="#visit" data-i18n="nav.visit">Your visit</a>
+        <a href="#find" data-i18n="nav.find">Find us</a>
+      </nav>
+
+      <div class="nav-right">
+        <span class="status" data-status><i></i><span>Checking hours…</span></span>
+        <div class="lang lang--nav" role="group" aria-label="Language · ଭାଷା">
+          <button type="button" data-lang="mix" aria-pressed="true" title="ଓଡ଼ିଆ + English">Mix</button>
+          <button type="button" data-lang="or" aria-pressed="false" lang="or">ଓଡ଼ିଆ</button>
+          <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+        <a class="btn btn-ink btn-sm nav-book" href="#book" data-i18n="nav.book">Book a visit</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <a href="#smile-map"><small>01</small><span data-i18n="nav.map">Smile Map</span></a>
+      <a href="#treatments"><small>02</small><span data-i18n="nav.treat">Treatments</span></a>
+      <a href="#shade"><small>03</small><span data-i18n="nav.shade">Shade Studio</span></a>
+      <a href="#visit"><small>04</small><span data-i18n="nav.visit">Your visit</span></a>
+      <a href="#clinic"><small>05</small><span data-i18n="clinic.kicker">The clinic</span></a>
+      <a href="#book"><small>06</small><span data-i18n="nav.book">Book a visit</span></a>
+      <a href="#find"><small>07</small><span data-i18n="nav.find">Find us</span></a>
+    </nav>
+    <div class="menu-foot">
+      <div class="lang lang--menu" role="group" aria-label="Language · ଭାଷା">
+        <button type="button" data-lang="mix" aria-pressed="true" title="ଓଡ଼ିଆ + English">Mix</button>
+        <button type="button" data-lang="or" aria-pressed="false" lang="or">ଓଡ଼ିଆ</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+      </div>
+      <span class="status status--light" data-status><i></i><span></span></span>
+      <a data-tel href="#"><span data-phone></span></a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="container hero-meta">
+        <span data-i18n="hero.meta1">Patient chart — You</span>
+        <span class="hide-sm">21.49° N · 86.93° E</span>
+        <span data-i18n="hero.meta3">Fandichaka · Baleswar · Odisha</span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="odia" lang="or">ନମସ୍କାର</span><span data-i18n="hero.eyebrow">Family dentistry in Fandichaka</span></p>
+          <h1 class="display hero-title">
+            <span class="line"><span data-i18n="hero.l1">The calmest</span></span>
+            <span class="line"><span data-i18n="hero.l2"><em>chair<svg class="swash" viewBox="0 0 220 24" preserveAspectRatio="none" aria-hidden="true"><path d="M3 16C46 5 92 4 128 11s70 10 89-4" /></svg></em> in</span></span>
+            <span class="line"><span data-i18n="hero.l3">Baleswar.</span></span>
+          </h1>
+          <p class="lede" data-i18n="hero.lede">Gentle, unhurried dental care for the whole family — from a child's very first check-up to a complete smile makeover. We explain everything before we touch anything.</p>
+          <div class="hero-cta">
+            <a href="#book" class="btn btn-ink btn-lg"><span data-i18n="nav.book">Book a visit</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+            <a href="#smile-map" class="btn btn-ghost btn-lg" data-i18n="hero.cta2">Tap where it hurts</a>
+          </div>
+          <ul class="hero-points">
+            <li><b>01</b><span data-i18n="hero.p1">Explain-first consultations</span></li>
+            <li><b>02</b><span data-i18n="hero.p2">Sterilised, sealed instruments</span></li>
+            <li><b>03</b><span data-i18n="hero.p3">Little ones to grandparents</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" data-tooth-stage>
+          <div class="hv-glow"></div>
+          <svg class="ring" viewBox="0 0 600 600" aria-hidden="true">
+            <defs><path id="ringPath" d="M300,300 m-262,0 a262,262 0 1,1 524,0 a262,262 0 1,1 -524,0" /></defs>
+            <circle class="ring-c" cx="300" cy="300" r="292" />
+            <circle class="ring-c ring-c--dash" cx="300" cy="300" r="236" />
+            <text><textPath href="#ringPath" textLength="1640" lengthAdjust="spacing">TARUN'S DENTAL CLINIC ✦ FANDICHAKA ✦ BALESWAR ✦ ODISHA ✦ SMILE WIDE ✦ TARUN'S DENTAL CLINIC ✦ FANDICHAKA ✦ BALESWAR ✦ ODISHA ✦ SMILE WIDE ✦</textPath></text>
+          </svg>
+
+          <div class="tooth-shadow"></div>
+          <div class="tooth-wrap">
+            <svg class="tooth" viewBox="0 0 400 480" data-active="enamel" aria-hidden="true">
+              <defs>
+                <linearGradient id="enamelGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#FFFFFF" />
+                  <stop offset=".42" stop-color="#F7F2E8" />
+                  <stop offset=".58" stop-color="#EFE3CB" />
+                  <stop offset="1" stop-color="#DEC7A0" />
+                </linearGradient>
+                <radialGradient id="shadeGrad" cx=".32" cy=".26" r=".95">
+                  <stop offset=".45" stop-color="#0D3631" stop-opacity="0" />
+                  <stop offset="1" stop-color="#0D3631" stop-opacity=".3" />
+                </radialGradient>
+                <radialGradient id="specGrad">
+                  <stop offset="0" stop-color="#fff" stop-opacity=".95" />
+                  <stop offset=".4" stop-color="#fff" stop-opacity=".45" />
+                  <stop offset="1" stop-color="#fff" stop-opacity="0" />
+                </radialGradient>
+                <clipPath id="toothClip">
+                  <path d="M110,60 C150,30 175,55 200,55 C225,55 250,30 290,60 C340,95 345,170 330,230 C318,280 305,300 300,340 C292,400 285,450 255,455 C228,458 225,400 215,350 C210,325 205,315 200,315 C195,315 190,325 185,350 C175,400 172,458 145,455 C115,450 108,400 100,340 C95,300 82,280 70,230 C55,170 60,95 110,60 Z" />
+                </clipPath>
+              </defs>
+              <g clip-path="url(#toothClip)">
+                <rect width="400" height="480" fill="url(#enamelGrad)" />
+                <path class="layer layer-dentine" transform="translate(200 245) scale(.84) translate(-200 -245)" d="M110,60 C150,30 175,55 200,55 C225,55 250,30 290,60 C340,95 345,170 330,230 C318,280 305,300 300,340 C292,400 285,450 255,455 C228,458 225,400 215,350 C210,325 205,315 200,315 C195,315 190,325 185,350 C175,400 172,458 145,455 C115,450 108,400 100,340 C95,300 82,280 70,230 C55,170 60,95 110,60 Z" />
+                <path class="layer layer-pulp" d="M162,150 C166,128 186,138 200,138 C214,138 234,128 238,150 C244,178 238,206 234,226 C230,250 240,300 248,350 C254,392 256,418 254,436 C248,436 244,420 238,392 C230,350 216,286 200,280 C184,286 170,350 162,392 C156,420 152,436 146,436 C144,418 146,392 152,350 C160,300 170,250 166,226 C162,206 156,178 162,150 Z" />
+                <path class="hl hl-enamel" d="M0 0H400V236C334 238 280 262 200 262C120 262 66 238 0 236Z" />
+                <path class="hl hl-root" d="M0 236C66 238 120 262 200 262C280 262 334 238 400 236V480H0Z" />
+                <path class="cej" d="M40 236C100 240 140 262 200 262C260 262 300 240 360 236" />
+                <rect width="400" height="480" fill="url(#shadeGrad)" />
+                <g id="spec" transform="translate(150 130) rotate(-24)"><ellipse rx="62" ry="118" fill="url(#specGrad)" /></g>
+                <ellipse cx="128" cy="112" rx="11" ry="30" transform="rotate(28 128 112)" fill="#fff" opacity=".85" />
+              </g>
+              <path fill="none" stroke="#0D3631" stroke-opacity=".14" stroke-width="2" d="M110,60 C150,30 175,55 200,55 C225,55 250,30 290,60 C340,95 345,170 330,230 C318,280 305,300 300,340 C292,400 285,450 255,455 C228,458 225,400 215,350 C210,325 205,315 200,315 C195,315 190,325 185,350 C175,400 172,458 145,455 C115,450 108,400 100,340 C95,300 82,280 70,230 C55,170 60,95 110,60 Z" />
+            </svg>
+          </div>
+
+          <button class="anno" type="button" data-layer="enamel" style="--x:64.5%; --y:23.7%; --c:#7FD9AE; --len:64px">
+            <span class="anno-dot"></span><span class="anno-line"></span>
+            <span class="anno-label"><b data-i18n="anno.enamel">Enamel</b><small data-i18n="anno.enamel.s">Hardest thing in your body</small></span>
+          </button>
+          <button class="anno anno--left" type="button" data-layer="dentine" style="--x:37%; --y:37%; --c:#E2BD72; --len:56px">
+            <span class="anno-dot"></span><span class="anno-line"></span>
+            <span class="anno-label"><b data-i18n="anno.dentine">Dentine</b><small data-i18n="anno.dentine.s">Feels the cold</small></span>
+          </button>
+          <button class="anno" type="button" data-layer="pulp" style="--x:52%; --y:44%; --c:#EE7A5F; --len:112px">
+            <span class="anno-dot"></span><span class="anno-line"></span>
+            <span class="anno-label"><b data-i18n="anno.pulp">Pulp</b><small data-i18n="anno.pulp.s">Where the nerve lives</small></span>
+          </button>
+          <button class="anno anno--left" type="button" data-layer="root" style="--x:42%; --y:69%; --c:#6FB8A6; --len:70px">
+            <span class="anno-dot"></span><span class="anno-line"></span>
+            <span class="anno-label"><b data-i18n="anno.root">Root</b><small data-i18n="anno.root.s">Anchored in bone</small></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span data-i18n="mq.1">Check-ups</span><span data-i18n="mq.2">Root canals</span><span data-i18n="mq.3">Implants</span><span data-i18n="mq.4">Clear aligners</span><span data-i18n="mq.5">Whitening</span><span data-i18n="mq.6">Kids' dentistry</span><span data-i18n="mq.7">Crowns &amp; bridges</span><span data-i18n="mq.8">Wisdom teeth</span><span data-i18n="mq.9">Scaling</span><span data-i18n="mq.10">Dentures</span><span data-i18n="mq.11">Smile design</span>
+        <span data-i18n="mq.1">Check-ups</span><span data-i18n="mq.2">Root canals</span><span data-i18n="mq.3">Implants</span><span data-i18n="mq.4">Clear aligners</span><span data-i18n="mq.5">Whitening</span><span data-i18n="mq.6">Kids' dentistry</span><span data-i18n="mq.7">Crowns &amp; bridges</span><span data-i18n="mq.8">Wisdom teeth</span><span data-i18n="mq.9">Scaling</span><span data-i18n="mq.10">Dentures</span><span data-i18n="mq.11">Smile design</span>
+      </div>
+    </div>
+
+    <!-- ============ SMILE MAP ============ -->
+    <section class="section section--sea" id="smile-map">
+      <div class="container">
+        <header class="section-head section-head--row" data-reveal>
+          <div>
+            <p class="kicker"><span>(01)</span><b data-i18n="map.kicker">Smile Map</b></p>
+            <h2 class="h2" data-i18n="map.h2">Tap where it <em>hurts.</em></h2>
+          </div>
+          <p class="section-lede" data-i18n="map.lede">Choose a tooth on the chart, tell us what you're feeling, and we'll show you what it usually means — and what a visit would look like.</p>
+        </header>
+
+        <div class="map-grid">
+          <div class="map-stage" data-reveal>
+            <div class="map-toolbar">
+              <div class="seg" role="tablist" aria-label="Smile Map mode" data-i18n-aria="map.segAria">
+                <button class="seg-btn is-on" type="button" role="tab" aria-selected="true" data-mode="explore" data-i18n="map.explore">Explore</button>
+                <button class="seg-btn" type="button" role="tab" aria-selected="false" data-mode="brush" data-i18n="map.brush">2-min brush timer</button>
+              </div>
+              <span class="mono map-hint" data-i18n="map.hint">32 teeth · FDI chart</span>
+            </div>
+            <svg id="arch" class="arch" viewBox="0 0 600 720" role="group" aria-label="Interactive chart of all 32 adult teeth" data-i18n-aria="map.archAria">
+              <line class="arch-mid" x1="0" y1="370" x2="232" y2="370" />
+              <line class="arch-mid" x1="368" y1="370" x2="600" y2="370" />
+              <text class="arch-side" x="2" y="360" data-i18n="map.right">Your right</text>
+              <text class="arch-side" x="598" y="360" text-anchor="end" data-i18n="map.left">Your left</text>
+              <text class="arch-label" x="300" y="246" data-i18n="map.upper">Upper jaw</text>
+              <text class="arch-label" x="300" y="506" data-i18n="map.lower">Lower jaw</text>
+              <text id="archCenter" class="arch-center" x="300" y="388">36</text>
+              <text id="archCenterSub" class="arch-center-sub" x="300" y="418">Selected</text>
+              <g id="teeth"></g>
+            </svg>
+          </div>
+
+          <aside class="map-panel" data-reveal style="--d:.1s">
+            <!-- Explore -->
+            <div class="panel-explore" data-panel="explore">
+              <div class="panel-anim" id="panelAnim">
+                <div class="tooth-id">
+                  <span class="tooth-num" id="tNum">36</span>
+                  <div>
+                    <p class="tooth-name" id="tName">Lower left first molar</p>
+                    <p class="mono tooth-type" id="tType">Molar · Quadrant 3</p>
+                  </div>
+                </div>
+                <p class="tooth-does" id="tDoes"></p>
+                <p class="tooth-fact" id="tFact"></p>
+                <div class="common" id="tCommon"></div>
+              </div>
+
+              <p class="mono label" data-i18n="map.feeling">What are you feeling?</p>
+              <div class="chips" id="symChips"></div>
+
+              <div class="verdict" id="verdict" data-urgency="routine" aria-live="polite" hidden>
+                <div class="verdict-top"><span class="urg-dot"></span><span id="vUrg">Routine</span></div>
+                <p><span class="mono" data-i18n="map.often">Often</span><span id="vCause"></span></p>
+                <p><span class="mono" data-i18n="map.next">Next step</span><span id="vNext"></span></p>
+              </div>
+
+              <div class="panel-cta">
+                <a href="#book" class="btn btn-ink" id="bookTooth"><span id="bookToothText">Book a check for tooth 36</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Brush timer -->
+            <div class="panel-brush" data-panel="brush" hidden>
+              <p class="mono label label--top" data-i18n="brush.label">Brush along with the glow</p>
+              <div class="brush-ring">
+                <svg viewBox="0 0 120 120" aria-hidden="true">
+                  <circle class="track" cx="60" cy="60" r="52" />
+                  <circle class="prog" id="bProg" cx="60" cy="60" r="52" />
+                </svg>
+                <div class="brush-time"><span id="bTime">2:00</span><small class="mono" id="bQuad">Ready?</small></div>
+              </div>
+              <p class="brush-tip" id="bTip">Thirty seconds for each corner of your mouth. Press start and follow the glowing teeth on the chart.</p>
+              <ol class="brush-steps" id="bSteps">
+                <li data-q="1" data-i18n="q.1">Upper right</li>
+                <li data-q="2" data-i18n="q.2">Upper left</li>
+                <li data-q="3" data-i18n="q.3">Lower left</li>
+                <li data-q="4" data-i18n="q.4">Lower right</li>
+              </ol>
+              <div class="brush-ctrl">
+                <button class="btn btn-ink" type="button" id="bStart">Start brushing</button>
+                <button class="btn btn-ghost" type="button" id="bReset" data-i18n="brush.reset">Reset</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+        <p class="disclaimer mono" data-i18n="map.disclaimer">A friendly guide, not a diagnosis — only an examination can tell for sure.</p>
+      </div>
+    </section>
+
+    <!-- ============ TREATMENTS ============ -->
+    <section class="section" id="treatments">
+      <div class="container treat-grid">
+        <header class="treat-head" data-reveal>
+          <p class="kicker"><span>(02)</span><b data-i18n="treat.kicker">Treatments</b></p>
+          <h2 class="h2" data-i18n="treat.h2">Everything your smile needs, <em>under one roof.</em></h2>
+          <p class="section-lede" data-i18n="treat.lede">Twelve treatments, one familiar chair. Open any of them to see what it involves and how many visits it usually takes.</p>
+          <div class="filters" role="group" aria-label="Filter treatments" data-i18n-aria="treat.filterAria">
+            <button class="filter is-on" type="button" data-filter="all" data-i18n="f.all">All <sup>12</sup></button>
+            <button class="filter" type="button" data-filter="everyday" data-i18n="f.everyday">Everyday care</button>
+            <button class="filter" type="button" data-filter="repair" data-i18n="f.repair">Repair</button>
+            <button class="filter" type="button" data-filter="replace" data-i18n="f.replace">Replace &amp; remove</button>
+            <button class="filter" type="button" data-filter="align" data-i18n="f.align">Align &amp; brighten</button>
+          </div>
+        </header>
+
+        <ol class="treat-list" data-reveal style="--d:.1s">
+          <li class="treat" data-cat="everyday">
+            <button class="treat-row" type="button" aria-expanded="false">
+              <span class="mono treat-no">01</span><span class="treat-name" data-i18n="t1.n">Check-up &amp; digital X-ray</span><span class="mono treat-tag" data-i18n="tag.everyday">Everyday</span><span class="treat-plus" aria-hidden="true"></span>
+            </button>
+            <div class="treat-body"><div class="treat-inner">
+              <p data-i18n="t1.d">A thorough look at your teeth, gums, bite and old fillings — with X-rays only when they're actually needed. You'll see photos of exactly what we see.</p>
+              <dl><div><dt data-i18n="dt.visits">Typical visits</dt><dd>1</dd></div><div><dt data-i18n="dt.chair">In the chair</dt><dd data-i18n="t1.v2">20–30 min</dd></div><div><dt data-i18n="dt.good">Good for</dt><dd data-i18n="t1.g">Everyone, every 6 months</dd></div></dl>
+            </div></div>
+          </li>
+          <li class="treat" data-cat="everyday">
+            <button class="treat-row" type="button" aria-expanded="false">
+              <span class="mono treat-no">02</span><span class="treat-name" data-i18n="t2.n">Scaling &amp; polishing</span><span class="mono treat-tag" data-i18n="tag.everyday">Everyday</span><span class="treat-plus" aria-hidden="true"></span>
+            </button>
+            <div class="treat-body"><div class="treat-inner">
+              <p data-i18n="t2.d">Removes the hardened tartar that brushing can't, calms bleeding gums and leaves your teeth feeling glass-smooth.</p>
+              <dl><div><dt data-i18n="dt.visits">Typical visits</dt><dd>1</dd></div><div><dt data-i18n="dt.chair">In the chair</dt><dd data-i18n="t2.v2">30–45 min</dd></div><div><dt data-i18n="dt.good">Good for</dt><dd data-i18n="t2.g">Bleeding gums, bad breath, stains</dd></div></dl>
+            </div></div>
+          </li>
+          <li class="treat" data-cat="everyday">
+            <button class="treat-row" type="button" aria-expanded="false">
+              <span class="mono treat-no">03</span><span class="treat-name" data-i18n="t3.n">Kids' dentistry</span><span class="mono treat-tag" data-i18n="tag.everyday">Everyday</span><span class="treat-plus" aria-hidden="true"></span>
+            </button>
+            <div class="treat-body"><div class="treat-inner">
+              <p data-i18n="t3.d">Happy first visits, fluoride, pit-and-fissure sealants and gentle fillings for milk teeth — at a pace little ones can handle.</p>
+              <dl><div><dt data-i18n="dt.visits">Typical visits</dt><dd>1+</dd></div><div><dt data-i18n="dt.chair">In the chair</dt><dd data-i18n="t3.v2">15–30 min</dd></div><div><dt data-i18n="dt.good">Good for</dt><dd data-i18n="t3.g">From the first tooth onwards</dd></div></dl>
+            </div></div>
+          </li>
+          <li class="treat" data-cat="repair">
+            <button class="treat-row" type="button" aria-expanded="false">
+              <span class="mono treat-no">04</span><span class="treat-name" data-i18n="t4.n">Tooth-coloured fillings</span><span class="mono treat-tag" data-i18n="tag.repair">Repair</span><span class="treat-plus" aria-hidden="true"></span>
+            </button>
+            <div class="treat-body"><div class="treat-inner">
+              <p data-i18n="t4.d">Composite fillings matched to your own shade, so the repair disappears into your smile.</p>
+              <dl><div><dt data-i18n="dt.visits">Typical visits</dt><dd>1</dd></div><div><dt data-i18n="dt.chair">In the chair</dt><dd data-i18n="t4.v2">30–45 min</dd></div><div><dt data-i18n="dt.good">Good for</dt><dd data-i18n="t4.g">Cavities, worn edges, small chips</dd></div></dl>
+            </div></div>
+          </li>
+          <li class="treat" data-cat="repair">
+            <button class="treat-row" type="button" aria-expanded="false">
+              <span class="mono treat-no">05</span><span class="treat-name" data-i18n="t5.n">Root canal treatment</span><span class="mono treat-tag" data-i18n="tag.repair">Repair</span><span class="treat-plus" aria-hidden="true"></span>
+            </button>
+            <div class="treat-body"><div class="treat-inner">
+              <p data-i18n="t5.d">Saves an infected tooth instead of removing it. Modern anaesthesia and rotary instruments make it far gentler than its reputation.</p>
+              <dl><div><dt data-i18n="dt.visits">Typical visits</dt><dd>1–3</dd></div><div><dt data-i18n="dt.chair">In the chair</dt><dd data-i18n="t5.v2">45–90 min</dd></div><div><dt data-i18n="dt.good">Good for</dt><dd data-i18n="t5.g">Lingering pain, abscess, deep decay</dd></div></dl>
+            </div></div>
+          </li>
+          <li class="treat" data-cat="repair">
+            <button class="treat-row" type="button" aria-expanded="false">
+              <span class="mono treat-no">06</span><span class="treat-name" data-i18n="t6.n">Crowns &amp; bridges</span><span class="mono treat-tag" data-i18n="tag.repair">Repair</span><span class="treat-plus" aria-hidden="true"></span>
+            </button>
+            <div class="treat-body"><div class="treat-inner">
+              <p data-i18n="t6.d">Zirconia, ceramic or metal-ceramic caps that protect a weakened tooth — or bridge the gap left by a missing one.</p>
+              <dl><div><dt data-i18n="dt.visits">Typical visits</dt><dd>2</dd></div><div><dt data-i18n="dt.time">Timeline</dt><dd data-i18n="t6.v2">About a week apart</dd></div><div><dt data-i18n="dt.good">Good for</dt><dd data-i18n="t6.g">After a root canal, cracked teeth</dd></div></dl>
+            </div></div>
+          </li>
+          <li class="treat" data-cat="replace">
+            <button class="treat-row" type="button" aria-expanded="false">
+              <span class="mono treat-no">07</span><span class="treat-name" data-i18n="t7.n">Dental implants</span><span class="mono treat-tag" data-i18n="tag.replace">Replace</span><span class="treat-plus" aria-hidden="true"></span>
+            </button>
+            <div class="treat-body"><div class="treat-inner">
+              <p data-i18n="t7.d">A titanium root that fuses with your jawbone, topped with a natural-looking crown. The closest thing to growing a tooth back.</p>
+              <dl><div><dt data-i18n="dt.visits">Typical visits</dt><dd>2–4</dd></div><div><dt data-i18n="dt.time">Timeline</dt><dd data-i18n="t7.v2">3–6 months</dd></div><div><dt data-i18n="dt.good">Good for</dt><dd data-i18n="t7.g">One or more missing teeth</dd></div></dl>
+            </div></div>
+          </li>
+          <li class="treat" data-cat="replace">
+            <button class="treat-row" type="button" aria-expanded="false">
+              <span class="mono treat-no">08</span><span class="treat-name" data-i18n="t8.n">Dentures</span><span class="mono treat-tag" data-i18n="tag.replace">Replace</span><span class="treat-plus" aria-hidden="true"></span>
+            </button>
+            <div class="treat-body"><div class="treat-inner">
+              <p data-i18n="t8.d">Comfortable full or partial dentures, including flexible options — made to fit well and to look like you.</p>
+              <dl><div><dt data-i18n="dt.visits">Typical visits</dt><dd>3–5</dd></div><div><dt data-i18n="dt.time">Timeline</dt><dd data-i18n="t8.v2">2–4 weeks</dd></div><div><dt data-i18n="dt.good">Good for</dt><dd data-i18n="t8.g">Several missing teeth</dd></div></dl>
+            </div></div>
+          </li>
+          <li class="treat" data-cat="replace">
+            <button class="treat-row" type="button" aria-expanded="false">
+              <span class="mono treat-no">09</span><span class="treat-name" data-i18n="t9.n">Extractions &amp; wisdom teeth</span><span class="mono treat-tag" data-i18n="tag.remove">Remove</span><span class="treat-plus" aria-hidden="true"></span>
+            </button>
+            <div class="treat-body"><div class="treat-inner">
+              <p data-i18n="t9.d">Gentle removal when a tooth truly can't be saved — including impacted wisdom teeth — with clear, written aftercare.</p>
+              <dl><div><dt data-i18n="dt.visits">Typical visits</dt><dd>1</dd></div><div><dt data-i18n="dt.chair">In the chair</dt><dd data-i18n="t9.v2">20–60 min</dd></div><div><dt data-i18n="dt.good">Good for</dt><dd data-i18n="t9.g">Impacted or broken-down teeth</dd></div></dl>
+            </div></div>
+          </li>
+          <li class="treat" data-cat="align">
+            <button class="treat-row" type="button" aria-expanded="false">
+              <span class="mono treat-no">10</span><span class="treat-name" data-i18n="t10.n">Braces &amp; clear aligners</span><span class="mono treat-tag" data-i18n="tag.align">Align</span><span class="treat-plus" aria-hidden="true"></span>
+            </button>
+            <div class="treat-body"><div class="treat-inner">
+              <p data-i18n="t10.d">Metal, ceramic or near-invisible aligners to straighten crowding, close gaps and correct your bite — for teens and adults.</p>
+              <dl><div><dt data-i18n="dt.reviews">Reviews</dt><dd data-i18n="t10.v1">Every 4–6 weeks</dd></div><div><dt data-i18n="dt.time">Timeline</dt><dd data-i18n="t10.v2">6–24 months</dd></div><div><dt data-i18n="dt.good">Good for</dt><dd data-i18n="t10.g">Crowding, gaps, overbite</dd></div></dl>
+            </div></div>
+          </li>
+          <li class="treat" data-cat="align">
+            <button class="treat-row" type="button" aria-expanded="false">
+              <span class="mono treat-no">11</span><span class="treat-name" data-i18n="t11.n">Teeth whitening</span><span class="mono treat-tag" data-i18n="tag.brighten">Brighten</span><span class="treat-plus" aria-hidden="true"></span>
+            </button>
+            <div class="treat-body"><div class="treat-inner">
+              <p data-i18n="t11.d">Professional in-clinic whitening that safely lifts years of tea, coffee, tobacco and paan stains. Try it in the Shade Studio below.</p>
+              <dl><div><dt data-i18n="dt.visits">Typical visits</dt><dd>1</dd></div><div><dt data-i18n="dt.chair">In the chair</dt><dd data-i18n="t11.v2">About 60 min</dd></div><div><dt data-i18n="dt.good">Good for</dt><dd data-i18n="t11.g">Stains, dull or yellowing teeth</dd></div></dl>
+            </div></div>
+          </li>
+          <li class="treat" data-cat="align">
+            <button class="treat-row" type="button" aria-expanded="false">
+              <span class="mono treat-no">12</span><span class="treat-name" data-i18n="t12.n">Smile design &amp; veneers</span><span class="mono treat-tag" data-i18n="tag.brighten">Brighten</span><span class="treat-plus" aria-hidden="true"></span>
+            </button>
+            <div class="treat-body"><div class="treat-inner">
+              <p data-i18n="t12.d">Thin porcelain or composite veneers to reshape, close gaps and even out colour — planned together and previewed before anything is done.</p>
+              <dl><div><dt data-i18n="dt.visits">Typical visits</dt><dd>2–3</dd></div><div><dt data-i18n="dt.time">Timeline</dt><dd data-i18n="t12.v2">1–3 weeks</dd></div><div><dt data-i18n="dt.good">Good for</dt><dd data-i18n="t12.g">Chipped, uneven or spaced front teeth</dd></div></dl>
+            </div></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ SHADE STUDIO ============ -->
+    <section class="section section--tight" id="shade">
+      <div class="container">
+        <div class="shade-card" data-reveal>
+          <div class="shade-copy">
+            <p class="kicker kicker--light"><span>(03)</span><b data-i18n="shade.kicker">Shade Studio</b></p>
+            <h2 class="h2" data-i18n="shade.h2">Find your shade.<br /><em>Then a brighter one.</em></h2>
+            <p class="shade-intro" data-i18n="shade.intro">Dentists match tooth colour with a 16-tab shade guide. Tap the tab closest to your teeth today, then drag across the smile to preview a professional whitening.</p>
+            <div class="shade-fan" id="shadeFan" role="radiogroup" aria-label="Tooth shade guide" data-i18n-aria="shade.fanAria"></div>
+            <div class="shade-readout">
+              <div><small class="mono" data-i18n="shade.today">Today</small><b id="shadeBefore">A3</b></div>
+              <svg class="readout-arrow" viewBox="0 0 48 12" aria-hidden="true"><path d="M0 6h44M38 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="1.5" /></svg>
+              <div><small class="mono" data-i18n="shade.after">After whitening*</small><b id="shadeAfter">A1</b></div>
+              <div class="readout-shift"><small class="mono" data-i18n="shade.shift">Shift</small><b id="shadeShift">7 tabs</b></div>
+            </div>
+            <p class="fine" data-i18n="shade.fine">*An illustration only. Real results depend on your teeth, enamel and habits.</p>
+          </div>
+
+          <div class="shade-compare" id="compare">
+            <div class="cmp-layer cmp-before" id="cmpBefore"><span class="cmp-tag mono"><span data-i18n="shade.tagToday">Today</span> · <b data-shade-label="before">A3</b></span></div>
+            <div class="cmp-layer cmp-after" id="cmpAfter"><span class="cmp-tag mono"><span data-i18n="shade.tagAfter">After</span> · <b data-shade-label="after">A1</b></span></div>
+            <div class="cmp-crop" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <div class="cmp-handle" aria-hidden="true"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" /></svg></span></div>
+            <input class="cmp-range" id="cmpRange" type="range" min="0" max="100" value="50" aria-label="Drag to compare today and after whitening" data-i18n-aria="shade.rangeAria" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ YOUR VISIT ============ -->
+    <section class="section" id="visit">
+      <div class="container">
+        <header class="section-head section-head--row" data-reveal>
+          <div>
+            <p class="kicker"><span>(04)</span><b data-i18n="visit.kicker">Your first visit</b></p>
+            <h2 class="h2" data-i18n="visit.h2">Four steps. <em>No surprises.</em></h2>
+          </div>
+          <p class="section-lede" data-i18n="visit.lede">From your first message to the follow-up call, here's exactly what happens — so there's nothing left to be nervous about.</p>
+        </header>
+        <div class="steps-wrap" id="stepsWrap">
+          <div class="steps-line" aria-hidden="true"><i id="stepsFill"></i></div>
+          <ol class="steps">
+            <li class="step" data-reveal>
+              <span class="step-no">1</span>
+              <span class="mono step-when" data-i18n="s1.w">Day 0 · 2 minutes</span>
+              <h3 data-i18n="s1.h">Say namaskar</h3>
+              <p data-i18n="s1.p">Message us on WhatsApp or call. Tell us what's bothering you and we'll find a slot that fits your day.</p>
+            </li>
+            <li class="step" data-reveal style="--d:.08s">
+              <span class="step-no">2</span>
+              <span class="mono step-when" data-i18n="s2.w">First visit · 30 min</span>
+              <h3 data-i18n="s2.h">An unhurried check-up</h3>
+              <p data-i18n="s2.p">We look, photograph and explain. You see on screen what we see — no jargon, no rush.</p>
+            </li>
+            <li class="step" data-reveal style="--d:.16s">
+              <span class="step-no">3</span>
+              <span class="mono step-when" data-i18n="s3.w">Same visit</span>
+              <h3 data-i18n="s3.h">A plan in plain words</h3>
+              <p data-i18n="s3.p">Your options, timelines and costs, written down before anything starts. Zero pressure.</p>
+            </li>
+            <li class="step" data-reveal style="--d:.24s">
+              <span class="step-no">4</span>
+              <span class="mono step-when" data-i18n="s4.w">After</span>
+              <h3 data-i18n="s4.h">Care, then aftercare</h3>
+              <p data-i18n="s4.p">Gentle treatment, clear instructions to take home, and a follow-up call to check you're okay.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE CLINIC ============ -->
+    <section class="section section--sea" id="clinic">
+      <div class="container clinic-grid">
+        <div class="doc-card" data-reveal>
+          <div class="doc-portrait" aria-hidden="true">
+            <svg viewBox="0 0 300 360">
+              <circle cx="150" cy="170" r="128" fill="none" stroke="rgba(168,235,203,.18)" />
+              <circle cx="150" cy="170" r="96" fill="none" stroke="rgba(168,235,203,.12)" stroke-dasharray="3 6" />
+              <text x="150" y="232" text-anchor="middle">T</text>
+            </svg>
+            <span class="odia doc-odia" data-i18n="doc.alt">ତରୁଣଙ୍କ ଦନ୍ତ ଚିକିତ୍ସାଳୟ</span>
+          </div>
+          <div class="doc-meta">
+            <p class="mono" data-i18n="doc.label">Your dentist</p>
+            <h3 data-i18n="doc.name">Dr. Tarun</h3>
+            <p class="doc-role" data-i18n="doc.role">Founder &amp; lead dentist, TARUN'S Dental Clinic, Fandichaka</p>
+          </div>
+        </div>
+
+        <div class="clinic-copy">
+          <header data-reveal>
+            <p class="kicker"><span>(05)</span><b data-i18n="clinic.kicker">The clinic</b></p>
+            <h2 class="h2" data-i18n="clinic.h2">A neighbourhood clinic, <em>big on care.</em></h2>
+            <p class="section-lede" data-i18n="clinic.lede">We'd rather spend ten more minutes explaining than one minute rushing. Everything else follows from that.</p>
+          </header>
+          <div class="promises" data-reveal style="--d:.1s">
+            <article class="promise">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h28a3 3 0 0 1 3 3v15a3 3 0 0 1-3 3H18l-8 6v-6H6a3 3 0 0 1-3-3V10a3 3 0 0 1 3-3z" /><path d="M11 15h18M11 20h11" /></svg>
+              <h3 data-i18n="pr1.h">Explain first</h3>
+              <p data-i18n="pr1.p">You'll always know what we're doing and why — before we do it.</p>
+            </article>
+            <article class="promise">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4l13 5v9c0 9-6 15-13 18C13 33 7 27 7 18V9z" /><path d="M14 19l4 4 8-8" /></svg>
+              <h3 data-i18n="pr2.h">Sterile, every time</h3>
+              <p data-i18n="pr2.p">Autoclaved, sealed instruments and fresh disposables for every single patient.</p>
+            </article>
+            <article class="promise">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 33s-12-7-12-16a7 7 0 0 1 12-5 7 7 0 0 1 12 5c0 9-12 16-12 16z" /></svg>
+              <h3 data-i18n="pr3.h">Pain-aware</h3>
+              <p data-i18n="pr3.p">Numbing gel before injections, and a break whenever you raise your hand.</p>
+            </article>
+            <article class="promise">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4h20v32l-5-3-5 3-5-3-5 3z" /><path d="M15 12h10M15 18h10M15 24h6" /></svg>
+              <h3 data-i18n="pr4.h">Fair &amp; upfront</h3>
+              <p data-i18n="pr4.p">A written estimate before treatment begins. No surprise add-ons.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BOOK ============ -->
+    <section class="section" id="book">
+      <div class="container book-grid">
+        <div class="book-form" data-reveal>
+          <p class="kicker"><span>(06)</span><b data-i18n="book.kicker">Book a visit</b></p>
+          <h2 class="h2" data-i18n="book.h2">Pick a day. <em>We'll do the rest.</em></h2>
+          <p class="section-lede" data-i18n="book.lede">Your request goes straight to the clinic's WhatsApp. We'll message you back to confirm the exact time.</p>
+
+          <form id="bookForm" novalidate>
+            <div class="field-row">
+              <label class="field" id="fieldName"><span data-i18n="f.name">Your name</span><input id="fName" name="name" autocomplete="name" placeholder="e.g. Priya Das" data-i18n-ph="f.namePh" required /></label>
+              <label class="field" id="fieldPhone"><span data-i18n="f.phone">Mobile number</span><input id="fPhone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile" data-i18n-ph="f.phonePh" required /></label>
+            </div>
+
+            <fieldset class="field">
+              <legend data-i18n="f.about">What's it about?</legend>
+              <div class="chips chips--light" id="concernChips"></div>
+            </fieldset>
+
+            <div class="tooth-pill" id="toothPill" hidden>
+              <span class="mono" data-i18n="pill.from">From Smile Map</span><b id="toothPillText">Tooth 36</b>
+              <button type="button" id="toothPillClear" aria-label="Remove tooth" data-i18n-aria="pill.clearAria">×</button>
+            </div>
+
+            <fieldset class="field">
+              <legend data-i18n="f.day">Pick a day</legend>
+              <div class="days" id="days"></div>
+            </fieldset>
+
+            <fieldset class="field">
+              <legend data-i18n="f.time">Time of day</legend>
+              <div class="slots">
+                <label class="slot"><input type="radio" name="slot" value="am" checked /><span><b data-i18n="f.morning">Morning</b><small id="slotMorning">10 AM – 2 PM</small></span></label>
+                <label class="slot"><input type="radio" name="slot" value="pm" /><span><b data-i18n="f.evening">Evening</b><small id="slotEvening">5 PM – 9 PM</small></span></label>
+              </div>
+            </fieldset>
+
+            <label class="field"><span data-i18n="f.note">Anything we should know? <i>(optional)</i></span><textarea id="fNote" rows="2" placeholder="Allergies, medicines, nervous about injections…" data-i18n-ph="f.notePh"></textarea></label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-ink btn-lg"><span data-i18n="f.submit">Request on WhatsApp</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.5 8.5 0 1 1 21 11.5z" /></svg>
+              </button>
+              <a class="call-link" data-tel href="#"><span data-i18n="f.call">Prefer to call?</span> <b data-phone></b></a>
+            </div>
+          </form>
+        </div>
+
+        <div class="pass-wrap" data-reveal style="--d:.12s">
+          <article class="pass" id="pass" aria-label="Preview of your visit request" data-i18n-aria="pass.aria">
+            <div class="pass-top">
+              <div class="pass-brand">
+                <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 14c6-4 9 0 12 0s6-4 12 0c7 5 6 15 4 21-1 4-3 6-3 10-1 6-2 9-4 9-3 0-3-6-4-10-1-3-3-4-5-4s-4 1-5 4c-1 4-1 10-4 10-2 0-3-3-4-9 0-4-2-6-3-10-2-6-3-16 4-21z" fill="currentColor" /></svg>
+                <div><b>TARUN'S</b><small class="mono" data-i18n="brand.sub">Dental Clinic · Fandichaka</small></div>
+              </div>
+              <span class="mono pass-kind" data-i18n="pass.kind">Visit pass</span>
+            </div>
+            <div class="pass-main">
+              <div class="pass-field pass-field--wide"><small data-i18n="pass.patient">Patient</small><b id="pName" class="is-empty">Your name</b></div>
+              <div class="pass-field"><small data-i18n="pass.concern">Concern</small><b id="pConcern">Check-up</b></div>
+              <div class="pass-field"><small data-i18n="pass.tooth">Tooth</small><b id="pTooth">—</b></div>
+              <div class="pass-big">
+                <div><small data-i18n="pass.date">Date</small><b id="pDate">—</b><span id="pMonth"></span></div>
+                <svg class="pass-arrow" viewBox="0 0 48 12" aria-hidden="true"><path d="M0 6h44M38 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="1.5" /></svg>
+                <div class="t-right"><small data-i18n="pass.slot">Slot</small><b id="pSlot">AM</b><span id="pSlotTime">10 AM – 2 PM</span></div>
+              </div>
+            </div>
+            <div class="pass-perf" aria-hidden="true"></div>
+            <div class="pass-stub">
+              <div class="barcode" id="barcode" aria-hidden="true"></div>
+              <span class="mono pass-code" id="pCode">TDC-0000</span>
+            </div>
+            <div class="stamp" id="stamp" aria-hidden="true" data-i18n="pass.stamp">Requested<small>We'll confirm on WhatsApp</small></div>
+          </article>
+          <p class="pass-note mono" data-i18n="pass.note">Live preview · updates as you type</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FIND US ============ -->
+    <section class="section section--tight-top" id="find">
+      <div class="container find-grid">
+        <div class="find-info" data-reveal>
+          <p class="kicker"><span>(07)</span><b data-i18n="find.kicker">Find us</b></p>
+          <h2 class="h2" data-i18n="find.h2">Right here in <em>Fandichaka.</em></h2>
+          <address data-i18n="find.address">TARUN'S Dental Clinic<br />Fandichaka, Baleswar<br />Odisha, India</address>
+          <div class="find-actions">
+            <a class="btn btn-ink" id="directions" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Fandichaka%2C%20Baleswar%2C%20Odisha"><span data-i18n="find.dir">Get directions</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9" /></svg>
+            </a>
+            <a class="btn btn-ghost" data-tel href="#" data-i18n="find.call">Call the clinic</a>
+          </div>
+          <table class="hours" aria-label="Opening hours (IST)" data-i18n-aria="find.hoursAria">
+            <caption class="mono"><span data-i18n="find.hours">Opening hours</span> <span data-status class="status"><i></i><span></span></span></caption>
+            <tbody id="hours"></tbody>
+          </table>
+        </div>
+        <div class="find-map" data-reveal style="--d:.1s">
+          <iframe id="mapFrame" title="Map of Fandichaka, Baleswar" data-i18n-title="find.mapTitle" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Fandichaka%2C%20Baleswar%2C%20Odisha&amp;z=15&amp;output=embed"></iframe>
+          <div class="map-badge">
+            <span class="map-pin" aria-hidden="true"></span>
+            <div><b data-i18n="find.badge">TARUN'S Dental Clinic</b><small class="mono" data-i18n="find.badgeSub">Fandichaka · Baleswar</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="container faq-grid">
+        <header data-reveal>
+          <p class="kicker"><span>(08)</span><b data-i18n="faq.kicker">Questions</b></p>
+          <h2 class="h2" data-i18n="faq.h2">Asked in the <em>waiting room.</em></h2>
+        </header>
+        <div class="faq-list" data-reveal style="--d:.1s">
+          <details class="faq" open>
+            <summary><span data-i18n="faq.q1">Does a root canal hurt?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p data-i18n="faq.a1">Much less than its reputation. With modern local anaesthesia most people feel pressure rather than pain — and the treatment usually ends the ache that brought them in. Raise your hand for a break at any time.</p></div>
+          </details>
+          <details class="faq">
+            <summary><span data-i18n="faq.q2">How often should I get a check-up and cleaning?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p data-i18n="faq.a2">For most people, every six months. If you have gum problems, diabetes or braces we may suggest more often — we'll tell you what's right for your mouth.</p></div>
+          </details>
+          <details class="faq">
+            <summary><span data-i18n="faq.q3">When should my child first see a dentist?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p data-i18n="faq.a3">By their first birthday, or within six months of the first tooth appearing. Early visits are short and playful, and they help children grow up unafraid of the dentist.</p></div>
+          </details>
+          <details class="faq">
+            <summary><span data-i18n="faq.q4">What should I do in a dental emergency?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p data-i18n="faq.a4">Call us straight away. For a knocked-out tooth, keep it moist in milk and come in as soon as possible. For severe facial swelling or bleeding that won't stop, don't wait.</p></div>
+          </details>
+          <details class="faq">
+            <summary><span data-i18n="faq.q5">Will I know the cost before treatment starts?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p data-i18n="faq.a5">Yes. After your check-up we'll walk you through your options and give you a written estimate. Nothing starts until you're comfortable with the plan.</p></div>
+          </details>
+          <details class="faq">
+            <summary><span data-i18n="faq.q6">Is teeth whitening safe?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p data-i18n="faq.a6">Professional whitening under a dentist's supervision is safe for most people. Some temporary sensitivity is common and settles within a few days. We'll check your teeth and gums first.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="foot-top">
+        <div class="foot-cta">
+          <p class="odia foot-odia" data-i18n="foot.alt">ତରୁଣଙ୍କ ଦନ୍ତ ଚିକିତ୍ସାଳୟ · ବାଲେଶ୍ୱର</p>
+          <h2 class="h2" data-i18n="foot.h2">Your smile's next chapter is <em>one tap away.</em></h2>
+          <a class="btn btn-mint btn-lg" href="#book"><span data-i18n="nav.book">Book a visit</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+        </div>
+        <div class="foot-cols">
+          <div><h4 class="mono" data-i18n="foot.visit">Visit</h4><p data-i18n="foot.addr">TARUN'S Dental Clinic<br />Fandichaka, Baleswar<br />Odisha, India</p></div>
+          <div><h4 class="mono" data-i18n="foot.talk">Talk</h4><p><a data-tel href="#"><span data-phone></span></a><br /><a data-wa href="#book" data-i18n="foot.wa">WhatsApp us</a></p></div>
+          <div><h4 class="mono" data-i18n="foot.explore">Explore</h4><p><a href="#smile-map" data-i18n="nav.map">Smile Map</a><br /><a href="#treatments" data-i18n="nav.treat">Treatments</a><br /><a href="#shade" data-i18n="nav.shade">Shade Studio</a><br /><a href="#faq" data-i18n="nav.faq">Questions</a></p></div>
+        </div>
+      </div>
+      <div class="foot-word" aria-hidden="true">TARUN'S</div>
+      <div class="foot-bottom mono">
+        <span>© <span id="year">2026</span> <span data-i18n="foot.copy">TARUN'S Dental Clinic, Fandichaka</span></span>
+        <span data-i18n="foot.disc">The Smile Map is a guide, not a diagnosis</span>
+        <a href="#top" data-i18n="foot.top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile action bar -->
+  <div class="mobile-bar">
+    <a data-tel href="#" data-i18n="mb.call">Call</a>
+    <a data-wa href="#book" data-i18n="mb.wa">WhatsApp</a>
+    <a href="#book" class="is-primary" data-i18n="mb.book">Book a visit</a>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
